@@ -1,0 +1,1 @@
+dotnet tool install --global UiPath.CLI.Windows --version 2025.10.5
